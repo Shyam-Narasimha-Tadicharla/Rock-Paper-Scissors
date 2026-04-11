@@ -2,7 +2,7 @@
 
 A browser-based Rock Paper Scissors game where you play against the computer. The computer makes a random choice each round, and the result — win, lose, or draw — is displayed instantly along with a running scoreboard.
 
-🔗 **Live Demo**: [Play it here](https://your-deployment-link.com)
+🔗 **Live Demo**: [Play it here](https://shyam-narasimha-tadicharla.github.io/rock-paper-scissors/)
 
 ## Preview
 
@@ -34,7 +34,7 @@ A browser-based Rock Paper Scissors game where you play against the computer. Th
 ## Getting Started
 
 ### Option 1 — Play Live
-Visit: [your-deployment-link.com](https://your-deployment-link.com)
+Visit: [Link](https://shyam-narasimha-tadicharla.github.io/rock-paper-scissors/)
 
 ### Option 2 — Run Locally
 
@@ -86,7 +86,7 @@ On each button click:
 
 ## Author
 
-**Cun**
+**Shyam**
 - GitHub: [GitHub](https://github.com/Shyam-Narasimha-Tadicharla)
 - LinkedIn: [LinkedIn](https://www.linkedin.com/in/shyam-narasimha-tadicharla-750b6727a/)
 
